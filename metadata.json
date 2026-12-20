@@ -1,0 +1,6 @@
+{
+  "name": "HealthCamp Connect",
+  "description": "Community health camp discovery, digital token booking, medical records, and role-based coordination for patients, doctors, organizers, and admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
